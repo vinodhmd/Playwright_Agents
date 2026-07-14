@@ -1,0 +1,11 @@
+{
+  "name": "playwrightagents",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.54.1"
+  },
+  "scripts": {
+    "test": "playwright test"
+  }
+}
